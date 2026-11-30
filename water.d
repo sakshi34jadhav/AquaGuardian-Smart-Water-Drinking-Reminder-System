@@ -1,0 +1,16 @@
+.\water.o: water.c
+.\water.o: C:\Keil\ARM\Inc\Philips\lpc214x.h
+.\water.o: KPM.h
+.\water.o: types.h
+.\water.o: delay.h
+.\water.o: types.h
+.\water.o: defines.h
+.\water.o: lcd-defines.h
+.\water.o: rtc.h
+.\water.o: types.h
+.\water.o: lcd.h
+.\water.o: types.h
+.\water.o: interrupt.h
+.\water.o: types.h
+.\water.o: reminder.h
+.\water.o: types.h

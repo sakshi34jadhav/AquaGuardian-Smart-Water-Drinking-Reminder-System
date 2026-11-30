@@ -1,0 +1,92 @@
+Dependencies for Project 'AquaGuardian', Target 'Target 1': (DO NOT MODIFY !)
+F (.\Startup.s)(0x532C14EA)(--cpu ARM7TDMI --pd "__EVAL SETA 1" -g --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips--list .\startup.lst --xref -o .\startup.o --depend .\startup.d)
+F (.\test.c)(0x6A7B5E58)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\test.o --omf_browse .\test.crf --depend .\test.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+F (.\main.c)(0x6A834D1E)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\main.o --omf_browse .\main.crf --depend .\main.d)
+I (C:\Keil\ARM\Inc\Philips\lpc214x.h)(0x532C1500)
+I (lcd.h)(0x6A7B5F7D)
+I (types.h)(0x6A6CBC08)
+I (lcd-defines.h)(0x6A76E1E1)
+I (password.h)(0x6A774382)
+I (rtc.h)(0x6A74C5E3)
+I (rtc_defines.h)(0x6A762D40)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+I (interrupt.h)(0x6A7631AF)
+I (KPM.h)(0x6A7385D4)
+I (water.h)(0x6A834990)
+I (reminder.h)(0x6A834B1C)
+I (led_buzzer.h)(0x6A7626BC)
+F (.\KPM.c)(0x6A843DCD)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\kpm.o --omf_browse .\kpm.crf --depend .\kpm.d)
+I (C:\Keil\ARM\Inc\Philips\lpc214x.h)(0x532C1500)
+I (delay.h)(0x6A6CBE3B)
+I (types.h)(0x6A6CBC08)
+I (defines.h)(0x6A6CBBF9)
+I (KPM.h)(0x6A7385D4)
+F (.\delay.c)(0x6A76502F)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\delay.o --omf_browse .\delay.crf --depend .\delay.d)
+I (delay.h)(0x6A6CBE3B)
+I (types.h)(0x6A6CBC08)
+I (defines.h)(0x6A6CBBF9)
+F (.\lcd.c)(0x6A7B6477)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\lcd.o --omf_browse .\lcd.crf --depend .\lcd.d)
+I (C:\Keil\ARM\Inc\Philips\lpc214x.h)(0x532C1500)
+I (lcd.h)(0x6A7B5F7D)
+I (types.h)(0x6A6CBC08)
+I (lcd-defines.h)(0x6A76E1E1)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+F (.\rtc.c)(0x6A844021)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\rtc.o --omf_browse .\rtc.crf --depend .\rtc.d)
+I (C:\Keil\ARM\Inc\Philips\lpc214x.h)(0x532C1500)
+I (lcd.h)(0x6A7B5F7D)
+I (types.h)(0x6A6CBC08)
+I (lcd-defines.h)(0x6A76E1E1)
+I (rtc.h)(0x6A74C5E3)
+I (rtc_defines.h)(0x6A762D40)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+I (KPM.h)(0x6A7385D4)
+F (.\interrupt.c)(0x6A7721E2)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\interrupt.o --omf_browse .\interrupt.crf --depend .\interrupt.d)
+I (C:\Keil\ARM\Inc\Philips\lpc214x.h)(0x532C1500)
+I (delay.h)(0x6A6CBE3B)
+I (types.h)(0x6A6CBC08)
+I (defines.h)(0x6A6CBBF9)
+I (interrupt.h)(0x6A7631AF)
+F (.\water.c)(0x6A84460E)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\water.o --omf_browse .\water.crf --depend .\water.d)
+I (C:\Keil\ARM\Inc\Philips\lpc214x.h)(0x532C1500)
+I (KPM.h)(0x6A7385D4)
+I (types.h)(0x6A6CBC08)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+I (lcd-defines.h)(0x6A76E1E1)
+I (rtc.h)(0x6A74C5E3)
+I (lcd.h)(0x6A7B5F7D)
+I (interrupt.h)(0x6A7631AF)
+I (reminder.h)(0x6A834B1C)
+F (.\reminder.c)(0x6A842D0E)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\reminder.o --omf_browse .\reminder.crf --depend .\reminder.d)
+I (types.h)(0x6A6CBC08)
+I (lcd.h)(0x6A7B5F7D)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+I (rtc.h)(0x6A74C5E3)
+I (water.h)(0x6A834990)
+I (lcd-defines.h)(0x6A76E1E1)
+I (KPM.h)(0x6A7385D4)
+F (.\led_buzzer.c)(0x6A7B6138)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\led_buzzer.o --omf_browse .\led_buzzer.crf --depend .\led_buzzer.d)
+I (C:\Keil\ARM\Inc\Philips\Lpc214x.h)(0x532C1500)
+I (lcd.h)(0x6A7B5F7D)
+I (types.h)(0x6A6CBC08)
+I (led_buzzer.h)(0x6A7626BC)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+I (lcd-defines.h)(0x6A76E1E1)
+I (water.h)(0x6A834990)
+F (.\password.c)(0x6A835219)(-c --cpu ARM7TDMI -D__EVAL -g -O0 --apcs=interwork -I C:\Keil\ARM\RV31\INC-I C:\Keil\ARM\CMSIS\Include-I C:\Keil\ARM\Inc\Philips-o .\password.o --omf_browse .\password.crf --depend .\password.d)
+I (C:\Keil\ARM\Inc\Philips\LPC21xx.h)(0x532C1500)
+I (password.h)(0x6A774382)
+I (types.h)(0x6A6CBC08)
+I (lcd.h)(0x6A7B5F7D)
+I (lcd-defines.h)(0x6A76E1E1)
+I (KPM.h)(0x6A7385D4)
+I (delay.h)(0x6A6CBE3B)
+I (defines.h)(0x6A6CBBF9)
+I (rtc.h)(0x6A74C5E3)
+I (water.h)(0x6A834990)

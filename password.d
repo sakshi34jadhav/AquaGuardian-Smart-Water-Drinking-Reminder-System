@@ -1,0 +1,16 @@
+.\password.o: password.c
+.\password.o: C:\Keil\ARM\Inc\Philips\LPC21xx.h
+.\password.o: password.h
+.\password.o: types.h
+.\password.o: lcd.h
+.\password.o: types.h
+.\password.o: lcd-defines.h
+.\password.o: KPM.h
+.\password.o: types.h
+.\password.o: delay.h
+.\password.o: types.h
+.\password.o: defines.h
+.\password.o: rtc.h
+.\password.o: types.h
+.\password.o: water.h
+.\password.o: types.h

@@ -1,0 +1,87 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Project:</h2>
+D:\embedded c\ARM\MINI PROJECT\AquaGuardian.uvproj
+Project File Date:  08/06/2026
+
+<h2>Output:</h2>
+Build target 'Target 1'
+linking...
+Program Size: Code=6964 RO-data=32 RW-data=76 ZI-data=1260  
+FromELF: creating hex file...
+".\test.axf" - 0 Error(s), 0 Warning(s).
+</pre>
+</body>
+</html>
+ype "char *" is incompatible with parameter of type "s8 *"
+      StrLCD(timeStr);
+rtc.c(212): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+      StrLCD(dateStr);
+rtc.c(220): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+      StrLCD(dayStr);
+rtc.c(253): warning:  #223-D: function "GetKey" declared implicitly
+          key = GetKey();
+rtc.c(261): warning:  #223-D: function "delay_ms" declared implicitly
+              delay_ms(100);
+rtc.c(351): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+              StrLCD(timeStr);
+rtc.c(355): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+              StrLCD(dateStr);
+rtc.c(359): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+              StrLCD(dayStr);
+rtc.c(429): warning:  #223-D: function "delay_ms" declared implicitly
+                  delay_ms(1000);
+rtc.c(437): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+                  StrLCD(timeStr);
+rtc.c(441): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+                  StrLCD(dateStr);
+rtc.c(445): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+                  StrLCD(dayStr);
+rtc.c(477): warning:  #223-D: function "delay_ms" declared implicitly
+              delay_ms(1000);
+rtc.c: 13 warnings, 0 errors
+compiling interrupt.c...
+linking...
+Program Size: Code=6964 RO-data=32 RW-data=76 ZI-data=1260  
+FromELF: creating hex file...
+".\test.axf" - 0 Error(s), 13 Warning(s).
+  #20: identifier "mon" is undefined
+                 (mon<1 || mon>12) ||
+rtc.c(413): error:  #20: identifier "yy" is undefined
+                 (yy<2000 || yy>2099))
+rtc.c(424): warning:  #223-D: function "delay_ms" declared implicitly
+                  delay_ms(1000);
+rtc.c(432): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+                  StrLCD(timeStr);
+rtc.c(436): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+                  StrLCD(dateStr);
+rtc.c(440): warning:  #167-D: argument of type "char *" is incompatible with parameter of type "s8 *"
+                  StrLCD(dayStr);
+rtc.c(444): error:  #115: a continue statement may only be used within a loop
+                  continue;
+rtc.c(472): warning:  #223-D: function "delay_ms" declared implicitly
+              delay_ms(1000);
+rtc.c(488): error:  #169: expected a declaration
+          else if(key >= '0' && key <= '9')
+rtc.c(512): warning:  #12-D: parsing restarts here after previous syntax error
+                  dateStr[p-8]=key;
+rtc.c(515): error:  #79: expected a type specifier
+                  CmdLCD(GOTO_LINE2_POS0+(p-8));
+rtc.c(515): warning:  #77-D: this declaration has no storage class or type specifier
+                  CmdLCD(GOTO_LINE2_POS0+(p-8));
+rtc.c(515): error:  #147: declaration is incompatible with "void CmdLCD(u8)" (declared at line 4 of "lcd.h")
+                  CmdLCD(GOTO_LINE2_POS0+(p-8));
+rtc.c(517): warning:  #77-D: this declaration has no storage class or type specifier
+                  CharLCD(key);
+rtc.c(517): error:  #92: identifier-list parameters may only be used in a function definition
+                  CharLCD(key);
+rtc.c(517): error:  #147: declaration is incompatible with "void CharLCD(u8)" (declared at line 5 of "lcd.h")
+                  CharLCD(key);
+rtc.c(519): error:  #169: expected a declaration
+              }
+rtc.c(539): warning: At end of source:  #12-D: parsing restarts here after previous syntax error
+rtc.c: 20 warnings, 16 errors
+".\test.axf" - 16 Error(s), 20 Warning(s).
+Target not created

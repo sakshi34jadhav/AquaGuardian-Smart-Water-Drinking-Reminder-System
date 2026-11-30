@@ -1,0 +1,14 @@
+.\reminder.o: reminder.c
+.\reminder.o: types.h
+.\reminder.o: lcd.h
+.\reminder.o: types.h
+.\reminder.o: delay.h
+.\reminder.o: types.h
+.\reminder.o: defines.h
+.\reminder.o: rtc.h
+.\reminder.o: types.h
+.\reminder.o: water.h
+.\reminder.o: types.h
+.\reminder.o: lcd-defines.h
+.\reminder.o: KPM.h
+.\reminder.o: types.h

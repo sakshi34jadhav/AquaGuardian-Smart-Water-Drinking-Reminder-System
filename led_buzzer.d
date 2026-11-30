@@ -1,0 +1,11 @@
+.\led_buzzer.o: led_buzzer.c
+.\led_buzzer.o: C:\Keil\ARM\Inc\Philips\Lpc214x.h
+.\led_buzzer.o: lcd.h
+.\led_buzzer.o: types.h
+.\led_buzzer.o: led_buzzer.h
+.\led_buzzer.o: delay.h
+.\led_buzzer.o: types.h
+.\led_buzzer.o: defines.h
+.\led_buzzer.o: lcd-defines.h
+.\led_buzzer.o: water.h
+.\led_buzzer.o: types.h

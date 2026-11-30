@@ -1,0 +1,12 @@
+--cpu ARM7TDMI
+".\startup.o"
+".\main.o"
+".\kpm.o"
+".\delay.o"
+".\lcd.o"
+".\rtc.o"
+".\interrupt.o"
+--strict --scatter ".\AquaGuardian.sct"
+--summary_stderr --info summarysizes --map --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\AquaGuardian.map" -o .\AquaGuardian.axf
